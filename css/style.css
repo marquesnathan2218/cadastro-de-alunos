@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(70, 139, 0);
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+p{
+    font-size: large;
+    font-style: italic;
+    color: rgb(153, 48, 10);
+}
